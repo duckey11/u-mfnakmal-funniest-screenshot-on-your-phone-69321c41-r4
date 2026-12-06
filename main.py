@@ -258,8 +258,8 @@ draw_text(28, 166, "Weekly Report - Nov 30 to Dec 6", 2, GREY)
 rounded_rect(24, 200, 528, 136, 24, WHITE)
 draw_text(48, 220, "DAILY AVERAGE", 2, GREY)
 draw_text(48, 248, "14h 37m", 8, BLACK)
-fill_triangle_up(48, 312, 14, 12, RED)
-draw_text(68, 310, "312% from last week", 2, RED)
+fill_triangle_up(48, 312, 21, 18, RED)
+draw_text(75, 310, "312% from last week", 3, RED)
 
 # Card 2 x24 w528 y352-560
 rounded_rect(24, 352, 528, 208, 24, WHITE)
